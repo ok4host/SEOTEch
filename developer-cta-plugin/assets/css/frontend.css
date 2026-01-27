@@ -1,0 +1,91 @@
+#dev-cta-wrapper {
+    position: fixed;
+    bottom: 20px;
+    z-index: 999999;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: opacity 0.3s ease;
+}
+
+#dev-cta-wrapper.dev-cta-right {
+    right: 20px;
+}
+
+#dev-cta-wrapper.dev-cta-left {
+    left: 20px;
+}
+
+.dev-cta-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 50px;
+    color: #fff !important;
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    line-height: 1;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.dev-cta-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    color: #fff !important;
+    text-decoration: none !important;
+}
+
+.dev-cta-btn:focus {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.dev-cta-btn svg {
+    flex-shrink: 0;
+}
+
+.dev-cta-label {
+    white-space: nowrap;
+}
+
+/* Mobile: show icons only */
+@media (max-width: 768px) {
+    .dev-cta-label {
+        display: none;
+    }
+
+    .dev-cta-btn {
+        padding: 14px;
+        border-radius: 50%;
+    }
+
+    #dev-cta-wrapper {
+        bottom: 16px;
+    }
+
+    #dev-cta-wrapper.dev-cta-right {
+        right: 16px;
+    }
+
+    #dev-cta-wrapper.dev-cta-left {
+        left: 16px;
+    }
+}
+
+/* Visibility controls */
+@media (max-width: 768px) {
+    .dev-cta-hide-mobile {
+        display: none !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .dev-cta-hide-desktop {
+        display: none !important;
+    }
+}
